@@ -1,0 +1,294 @@
+#ai-seo-sidebar {
+  position: fixed;
+  top: 0;
+  right: -350px;
+  width: 350px;
+  height: 100vh;
+  background-color: #f4f6f8;
+  box-shadow: -3px 0 10px rgba(0,0,0,0.15);
+  z-index: 999999;
+  transition: right 0.3s ease-in-out;
+  font-family: 'Inter', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+#ai-seo-sidebar.open {
+  right: 0;
+}
+
+#ai-seo-header {
+  background-color: #10a37f;
+  color: white;
+  padding: 15px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+#ai-seo-close {
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+}
+
+#ai-seo-content {
+  padding: 20px;
+  flex-grow: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.ai-seo-toggle-container {
+  margin-bottom: 20px;
+  padding: 10px;
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.ai-seo-toggle-label {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  cursor: pointer;
+}
+
+.ai-seo-toggle-label input {
+  margin-right: 10px;
+  width: 16px;
+  height: 16px;
+}
+
+.ai-seo-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  background-color: #10a37f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.ai-seo-btn:hover {
+  background-color: #0d8a6a;
+}
+
+.ai-seo-btn-alt {
+  background-color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.ai-seo-btn-alt:hover {
+  background-color: #1d4ed8;
+}
+
+.ai-seo-btn-danger {
+  background-color: #ef4444;
+}
+
+.ai-seo-btn-danger:hover {
+  background-color: #dc2626;
+}
+
+.ai-seo-btn-success {
+  background-color: #10b981;
+}
+
+.ai-seo-btn-success:hover {
+  background-color: #059669;
+}
+
+.ai-seo-delay-container {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.ai-seo-delay-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.ai-seo-delay-row input {
+  width: 60px;
+  padding: 4px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.ai-seo-upload-btn {
+  display: block;
+  width: calc(100% - 24px);
+  padding: 12px;
+  margin-bottom: 20px;
+  background-color: #e5e7eb;
+  color: #374151;
+  text-align: center;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px dashed #9ca3af;
+  transition: background-color 0.2s;
+}
+
+.ai-seo-upload-btn:hover {
+  background-color: #d1d5db;
+}
+
+.ai-seo-section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4b5563;
+  margin-bottom: 10px;
+}
+
+#ai-seo-queue-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+#ai-seo-queue-list li {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 13px;
+  color: #374151;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#ai-seo-queue-list li:last-child {
+  border-bottom: none;
+}
+
+#ai-seo-status {
+  font-size: 13px;
+  color: #4b5563;
+  margin-top: auto;
+  padding: 12px;
+  background: #e5e7eb;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Dashboard Campaigns List */
+#ai-seo-campaigns-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.ai-seo-campaign-item {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ai-seo-campaign-item.active-campaign {
+  border: 2px solid #2563eb;
+}
+
+.ai-seo-campaign-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 13px;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.ai-seo-campaign-meta {
+  font-size: 11px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.ai-seo-campaign-progress-container {
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.ai-seo-campaign-progress-bar {
+  height: 100%;
+  background: #10a37f;
+  width: 0%;
+  transition: width 0.3s;
+}
+
+.ai-seo-campaign-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.ai-seo-campaign-btn {
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.15s;
+}
+
+.ai-seo-campaign-btn-start {
+  background-color: #10a37f;
+  flex: 1;
+}
+.ai-seo-campaign-btn-start:hover {
+  background-color: #0d8a6a;
+}
+
+.ai-seo-campaign-btn-pause {
+  background-color: #f59e0b;
+  flex: 1;
+}
+.ai-seo-campaign-btn-pause:hover {
+  background-color: #d97706;
+}
+
+.ai-seo-campaign-btn-delete {
+  background-color: #ef4444;
+}
+.ai-seo-campaign-btn-delete:hover {
+  background-color: #dc2626;
+}
